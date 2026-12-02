@@ -14,11 +14,15 @@ Inputfilerna committas inte (AoC ber om att de inte delas).
 
 ### Språkplan
 
-| Dag | Språk | Dag | Språk |
-|---|---|---|---|
-| 1 | Python | 7 | C |
-| 2 | JavaScript | 8 | C++ |
-| 3 | Go | 9 | TypeScript |
-| 4 | Rust | 10 | PHP |
-| 5 | Ruby | 11 | Perl |
-| 6 | Java | 12 | Lua |
+Ett språk per dag. AoC har 12 dagar sedan 2025, så dag 13–24 är reserver om det blir fler dagar (eller om ett språk inte går att installera).
+
+| Dag | Språk | Dag | Språk | Dag | Språk |
+|---|---|---|---|---|---|
+| 1 | Python | 9 | TypeScript | 17 | OCaml |
+| 2 | JavaScript | 10 | PHP | 18 | Zig |
+| 3 | Go | 11 | Perl | 19 | Julia |
+| 4 | Rust | 12 | Lua | 20 | Swift |
+| 5 | Ruby | 13 | Kotlin | 21 | Scala |
+| 6 | Java | 14 | Haskell | 22 | Clojure |
+| 7 | C | 15 | C# | 23 | Nim |
+| 8 | C++ | 16 | Elixir | 24 | Bash |
