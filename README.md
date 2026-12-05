@@ -9,6 +9,7 @@ Lösningar till [Advent of Code](https://adventofcode.com/), ett nytt programmer
 | 1 | Dusty Shed | Python | `cd 2026/day01 && python3 -m unittest && python3 solution.py` |
 | 2 | Fulminating Farmland | JavaScript (Node) | `cd 2026/day02 && node --test && node solution.js` |
 | 3 | Foggy Forest | Go | `cd 2026/day03 && go test && go run .` |
+| 4 | Perilous Pier | Rust | `cd 2026/day04 && cargo test && cargo run --release` |
 
 Varje lösning läser `input.txt` i dagens katalog (eller en sökväg som argument) och skriver ut båda svaren.
 Inputfilerna committas inte (AoC ber om att de inte delas).
