@@ -14,6 +14,7 @@ Lösningar till [Advent of Code](https://adventofcode.com/), ett nytt programmer
 | 6 | Obscured Airfield | Java | `cd 2026/day06 && javac -d out *.java && java -cp out SolutionTest && java -cp out Solution` |
 | 7 | Lava Flows | C | `cd 2026/day07 && make test && make run` |
 | 8 | Word Pass | C++ | `cd 2026/day08 && make test && make run` |
+| 9 | Peaceful Parlor | TypeScript (Bun) | `cd 2026/day09 && bun test && bun solution.ts` |
 
 Varje lösning läser `input.txt` i dagens katalog (eller en sökväg som argument) och skriver ut båda svaren.
 Inputfilerna committas inte (AoC ber om att de inte delas).
