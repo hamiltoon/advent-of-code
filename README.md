@@ -13,6 +13,7 @@ Lösningar till [Advent of Code](https://adventofcode.com/), ett nytt programmer
 | 5 | Rhythmic Factory | Ruby | `cd 2026/day05 && ruby test_solution.rb && ruby solution.rb` |
 | 6 | Obscured Airfield | Java | `cd 2026/day06 && javac -d out *.java && java -cp out SolutionTest && java -cp out Solution` |
 | 7 | Lava Flows | C | `cd 2026/day07 && make test && make run` |
+| 8 | Word Pass | C++ | `cd 2026/day08 && make test && make run` |
 
 Varje lösning läser `input.txt` i dagens katalog (eller en sökväg som argument) och skriver ut båda svaren.
 Inputfilerna committas inte (AoC ber om att de inte delas).
