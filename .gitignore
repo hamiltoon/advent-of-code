@@ -4,5 +4,6 @@
 2026/day08/day08
 2026/day08/test_day08
 __pycache__/
+node_modules/
 out/
 target/
